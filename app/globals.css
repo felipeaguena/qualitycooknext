@@ -1,4 +1,6 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --background: #ffffff;
@@ -12,15 +14,52 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #ededed;
+    --foreground: #0a0a0a;
+  }
+}
+
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding-inline-start: none;
+}
+
+.hero {
+  font-size: 7rem;
+  text-align: center;
+  line-height: 4.5rem;
+}
+
+.heroMain {
+  background-image: url('@/public/009-1.webp');
+  background-size: cover;
+  background-position: center;
+  gap: 1.5rem;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.heroH2 {
+  font-size: 1.6rem;
+  text-align: center;
+  line-height: 2.5rem;
 }

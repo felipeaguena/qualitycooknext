@@ -1,0 +1,10 @@
+.heroSobre {
+  background-image: url('@/public/009-1.webp');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
